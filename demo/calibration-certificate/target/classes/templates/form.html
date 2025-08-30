@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Calibration Form</title>
+</head>
+<body>
+<h1>Enter Calibration Details</h1>
+<form action="/calibration/submit" method="post">
+    <h3>Company Details</h3>
+    <input type="text" name="name" placeholder="Company Name" required />
+    <input type="text" name="address" placeholder="Address" required />
+    <input type="text" name="certificateNo" placeholder="Certificate No." required />
+    <input type="date" name="calibrationDate" required />
+
+    <h3>Device Details</h3>
+    <input type="text" name="nomenclature" placeholder="Nomenclature" required />
+    <input type="text" name="make" placeholder="Make" required />
+    <input type="text" name="model" placeholder="Model" required />
+
+    <h3>Meter Readings</h3>
+    <input type="number" name="range" placeholder="Range (V)" required />
+    <input type="number" name="standardReading" placeholder="Standard Reading" required />
+    <input type="number" name="dutReading" placeholder="DUT Reading" required />
+    <input type="number" name="average" placeholder="Average" required />
+
+    <button type="submit">Submit</button>
+</form>
+</body>
+</html>
